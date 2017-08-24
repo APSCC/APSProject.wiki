@@ -24,4 +24,3 @@ Atribuições: Desenvolvedor e Designer <br>
 
 ## Visão de negócio
 
-
