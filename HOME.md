@@ -29,6 +29,6 @@
 * [Modelos de domínio](https://github.com/APSCC/APSProject/wiki/Modelo-de-dom%C3%ADnio)
 
 ## Diagramas de interação
-[Diagramas de sequência](https://github.com/APSCC/APSProject/wiki/Diagramas-de-sequ%C3%AAncia)
+* [Diagramas de sequência](https://github.com/APSCC/APSProject/wiki/Diagramas-de-sequ%C3%AAncia)
 * [Diagramas de comunicação](https://github.com/APSCC/APSProject/wiki/DIAGRAMAS-COMUNICACAO)
 * [Contratos de operação](https://github.com/APSCC/APSProject/wiki/Contratos-de-opera%C3%A7%C3%A3o)
