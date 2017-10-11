@@ -1,6 +1,5 @@
 ## Contratos de operação dos principais casos de uso
 ### Pedir Moto
-
 Operação: pedirMoto(origem, destino, motorista)
 <br>Referência: CDU01 Pedir Moto.
 <br>Pré-condição: Estar com o aplicativo em uso.
