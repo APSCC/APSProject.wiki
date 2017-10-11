@@ -1,7 +1,4 @@
-Espeficicação suplementar
 
-Realizar pagamento:
- 
 Funcionalidade:
 Tratamento de erros que possam vir ocorrer, em relação ao pagamento, por exemplo liberação de crédito.
 Verificação de validação de dados da conta, e dados do usuário.
