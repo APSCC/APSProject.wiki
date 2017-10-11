@@ -1,1 +1,0 @@
-![](http://uploaddeimagens.com.br/imagens/capturar4-png--41)
