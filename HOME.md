@@ -19,6 +19,7 @@
 [Lista de riscos](https://github.com/APSCC/APSProject/wiki/LISTA-DE-RISCOS)
 <br>[Glossário](https://github.com/APSCC/APSProject/wiki/GLOSS%C3%81RIO)
 <br>[Telas referentes aos casos de uso principais](https://github.com/APSCC/APSProject/wiki/Telas-relacionadas-aos-CDU's-principais)
+<br>[Especificação suplementar](https://github.com/APSCC/APSProject/wiki/Especifica%C3%A7%C3%A3o-suplementar)
 
 
 ## FASE DE ELABORAÇÃO
