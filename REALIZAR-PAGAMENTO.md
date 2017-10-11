@@ -1,24 +1,24 @@
 
 
-Caso de uso CDU3 : Realizar pagamento:
+#### Caso de uso CDU3 : Realizar pagamento:
 
-Escopo : Aplicação para Mototaxistas – (MotoApp)
+#### Escopo : Aplicação para Mototaxistas – (MotoApp)
 
-Nível: Objetivo de Usuário 
+#### Nível: Objetivo de Usuário 
 
-Ator principal: Usuário
+#### Ator principal: Usuário
 
-Interessados e Interesses:
+#### Interessados e Interesses:
 Usuário: Deseja informar a foma de pagamento, ou até mesmo realizar o pagamento pelo próprio aplicativo. Deseja uma fácil interação com o sistema, já que realizar um pagamento não pode haver nem um tipo de mal esclarecimento ou gerar algum tipo de dúvida no usuário. Deseja um comprovante de pagamento digital.
 Mototaxista: Deseja ser informado sobre a forma de pagamento que o cliente escolheu, e caso o cliente realize o pagamento pelo próprio aplicativo, conferir se o pagamento foi realizado com sucesso, sem erros. 
 Sindicato dos Motoristas de Crateús: Deseja registrar precisamente as transações realizadas. Quer garantir que os pagamentos sejam constados e registrados para fazer uso desses dados para algum fim específico;
 Serviços de autorização de pagamento: Deseja receber solicitações de autorização de pagamentos. Deseja contabilizar a precisão de débito dos cartões ou contas dos clientes.
 
-Pré-condições: Ter solicitado o motorista
+#### Pré-condições: Ter solicitado o motorista
 
 Garantia de sucesso: A forma de pagamento foi escolhida com sucesso. Caso o pagamento seja realizado pelo aplicativo, o pagamento foi constado e realizado. O pagamento foi registrado e informado. As autorizações de pagamento foram registradas. O débito foi realizado. Recebo digital foi gerado.
 
-Cenário de sucesso principal:
+#### Cenário de sucesso principal:
 1 - O usuário escolher o motorista.
 2 - O usuário informa os dados necessários de rota.
 3 - O usuário avança para a forma de pagamento.
@@ -34,7 +34,7 @@ Cenário de sucesso principal:
 12 - O sistema mostra o “recibo digital” ao cliente.
 13 - O usuário finaliza a operação e espera pela moto.
 
-Extensões(Ou fluxos alternativos):
+#### Extensões(Ou fluxos alternativos):
 1A. O usuário está sem saldo na conta.
 1 - O sistema informa ao cliente que o saldo é insuficiente.
 2 - O sistema pede que o usuário escolha outra forma de pagamento.
@@ -52,16 +52,15 @@ Extensões(Ou fluxos alternativos):
 3A - A forma de pagamento escolhida foi pessoalmente
 1 - O sistema informa ao motorista
 
-Requesitos especiais:
+#### Requesitos especiais:
 - Interface de usuário com ícones visíveis e textos claros, para não gerar nenhum tipo de dúvida ao usuário.
 - Resposta de autorização de pagamento dentro de um pequeno período de tempo.
 
 
-Lista de Variantes Tecnológicas e de Dados:
+#### Lista de Variantes Tecnológicas e de Dados:
 1. Informação da agência bancária por seleção ou por teclado.
-
 Frequência de Ocorrência: Quase contínuo.
 
-Problemas em aberto: 
+#### Problemas em aberto: 
 - Qual personalização é necessária para diferentes tipos de pagamentos?
 - O usuário pode informar que pagou enquanto o motorista estava Offline.
