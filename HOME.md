@@ -13,7 +13,7 @@
 <br>[Glossário](https://github.com/APSCC/APSProject/wiki/GLOSS%C3%81RIO)
 
 ## Casos de uso
-<ul> [Casos de uso completos](https://github.com/APSCC/APSProject/wiki/CASOS-DE-USO-COMPLETOS)
+[Casos de uso completos](https://github.com/APSCC/APSProject/wiki/CASOS-DE-USO-COMPLETOS)
 <br>[Casos de uso resumidos](https://github.com/APSCC/APSProject/wiki/CASOS-DE-USO-RESUMIDOS)
 <br>[Casos de uso informais](https://github.com/APSCC/APSProject/wiki/CASOS-DE-USO-INFORMAIS)
 
