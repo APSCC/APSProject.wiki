@@ -2,7 +2,7 @@
 
 ## Análise e Projeto de Sistemas 
 
-[Participantes](https://github.com/APSCC/APSProject/wiki/PARTICIPANTES)
+[ENVOLVIDOS NO PROJETO](https://github.com/APSCC/APSProject/wiki/PARTICIPANTES)
 
 
 ## Visão de negócio
