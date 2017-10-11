@@ -5,7 +5,7 @@
 
 [CASOS DE USO](https://github.com/APSCC/APSProject/wiki/CASOS-USOS)
 
-[GLOSARIO] (https://github.com/APSCC/APSProject/wiki/GLOSARIO)
+[GLOSARIO](https://github.com/APSCC/APSProject/wiki/GLOSARIO)
 
 ## Visão de negócio
 
