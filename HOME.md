@@ -2,7 +2,7 @@
 
 ## Análise e Projeto de Sistemas 
 <center>
-<h1>APS<h1>
+APS
 <\center>
 
 [Envolvidos do projeto](https://github.com/APSCC/APSProject/wiki/PARTICIPANTES)
