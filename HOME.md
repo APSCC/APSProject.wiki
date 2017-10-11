@@ -33,7 +33,7 @@ O escopo do projeto pode não ter sido compreendido.
 
 [Casos de uso](https://github.com/APSCC/APSProject/wiki/CASOS-USOS)
 
-[Glossário](https://github.com/APSCC/APSProject/wiki/GLOSARIO)
+
 
 
 
