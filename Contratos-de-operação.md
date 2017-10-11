@@ -10,8 +10,8 @@ Operação: pedirMoto(origem, destino, motorista)
 <br>Criou-se uma instância de motorista[criação]
 <br>Associou-se o motorista com a corrida[Associação]
 
-#### Contrato de operação
-<br>Operação:cadastrarMototaxista(dados pessoais).
+### Contrato de operação
+<br>Operação: cadastrarMototaxista(dados pessoais).
 <br>Referências: CDU04 Cadastrar mototaxista.
 <br>Pré-condição: Mototaxista não está cadastrado no sistema.
 Pós-condição:
