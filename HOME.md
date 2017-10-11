@@ -1,9 +1,7 @@
 ## UFC - Campus de Crateús
 
-## Análise e Projeto de Sistemas 
-<center>
-APS
-<\center>
+##                         Análise e Projeto de Sistemas 
+
 
 [Envolvidos do projeto](https://github.com/APSCC/APSProject/wiki/PARTICIPANTES)
 
