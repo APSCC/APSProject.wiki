@@ -17,6 +17,9 @@
 <br>[Casos de uso resumidos](https://github.com/APSCC/APSProject/wiki/CASOS-DE-USO-RESUMIDOS)
 <br>[Casos de uso informais](https://github.com/APSCC/APSProject/wiki/CASOS-DE-USO-INFORMAIS)
 
+[Diagramas de comunicação](https://github.com/APSCC/APSProject/wiki/diagramasdecomunicacao)
+
+
 
 
 
