@@ -1,7 +1,6 @@
 ## CASOS DE USO COMPLETOS
-[Cadastrar mototaxista](https://github.com/APSCC/APSProject/wiki/CADASTRAR-MOTOTAXISTA)
-<br>[Pedir moto](https://github.com/APSCC/APSProject/wiki/Pedir-moto)
-<br>[Receber pedido](https://github.com/APSCC/APSProject/wiki/Receber-pedido)
-<br>[Realizar pagamento](https://github.com/APSCC/APSProject/wiki/REALIZAR-PAGAMENTO)
-
+<br>[CDU01 Pedir moto](https://github.com/APSCC/APSProject/wiki/Pedir-moto)
+<br>[CDU02 Receber pedido](https://github.com/APSCC/APSProject/wiki/Receber-pedido)
+<br>[CDU03 Realizar pagamento](https://github.com/APSCC/APSProject/wiki/REALIZAR-PAGAMENTO)
+<br>[CDU04 Cadastrar mototaxista](https://github.com/APSCC/APSProject/wiki/CADASTRAR-MOTOTAXISTA)
 
