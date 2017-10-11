@@ -11,13 +11,13 @@ Operação: pedirMoto(origem, destino, motorista)
 ### Receber pedido
 <br>Operação: confirmaçãoPedido(destino: String, formaDePagmento:
 String);
-<br>Referências cruzadas: CDU Receber Pedido
+<br>Referências cruzadas: CDU02 Receber Pedido
 <br>Pré-condições: existe um pedido em andamento
 <br>Pós-condições:
 <br>Criou-se uma instância x de Cliente com o destino e forma de
 pagamento [criação];
-<br> Associou-se x ao motorista correspondente [associação];
- <br>Status do motorista foi alterado de disponível para ocupado
+<br> Associou-se x ao motorista correspondente [associação];
+<br>Status do motorista foi alterado de disponível para ocupado
 [modificação];
 
 
