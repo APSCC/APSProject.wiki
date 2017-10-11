@@ -18,6 +18,7 @@
 <br>[Casos de uso resumidos](https://github.com/APSCC/APSProject/wiki/CASOS-DE-USO-RESUMIDOS)
 <br>[Casos de uso informais](https://github.com/APSCC/APSProject/wiki/CASOS-DE-USO-INFORMAIS)
 ## Protótipos de interface
+[Telas referentes aos casos de uso principais](https://github.com/APSCC/APSProject/wiki/Telas-relacionadas-aos-CDU's-principais)
 
 ## FASE DE ELABORAÇÃO
 ## Modelos de domínio
