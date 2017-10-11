@@ -21,7 +21,7 @@ pagamento [criação];
 [modificação];
 
 
-### Contrato de operação
+### Cadastrar mototaxista
 <br>Operação: cadastrarMototaxista(dados pessoais).
 <br>Referências: CDU04 Cadastrar mototaxista.
 <br>Pré-condição: Mototaxista não está cadastrado no sistema.
