@@ -12,26 +12,26 @@
 
 
 ## Casos de uso
-[Casos de uso completos](https://github.com/APSCC/APSProject/wiki/CASOS-DE-USO-COMPLETOS)
-<br>[Casos de uso resumidos](https://github.com/APSCC/APSProject/wiki/CASOS-DE-USO-RESUMIDOS)
-<br>[Casos de uso informais](https://github.com/APSCC/APSProject/wiki/CASOS-DE-USO-INFORMAIS)
+* [Casos de uso completos](https://github.com/APSCC/APSProject/wiki/CASOS-DE-USO-COMPLETOS)
+<br>* [Casos de uso resumidos](https://github.com/APSCC/APSProject/wiki/CASOS-DE-USO-RESUMIDOS)
+<br>* [Casos de uso informais](https://github.com/APSCC/APSProject/wiki/CASOS-DE-USO-INFORMAIS)
 ## Outros requesitos
-[Lista de riscos](https://github.com/APSCC/APSProject/wiki/LISTA-DE-RISCOS)
-<br>[Glossário](https://github.com/APSCC/APSProject/wiki/GLOSS%C3%81RIO)
-<br>[Telas referentes aos casos de uso principais](https://github.com/APSCC/APSProject/wiki/Telas-relacionadas-aos-CDU's-principais)
-<br>[Especificação suplementar](https://github.com/APSCC/APSProject/wiki/Especifica%C3%A7%C3%A3o-suplementar)
+* [Lista de riscos](https://github.com/APSCC/APSProject/wiki/LISTA-DE-RISCOS)
+<br>* [Glossário](https://github.com/APSCC/APSProject/wiki/GLOSS%C3%81RIO)
+<br>* [Telas referentes aos casos de uso principais](https://github.com/APSCC/APSProject/wiki/Telas-relacionadas-aos-CDU's-principais)
+<br>* [Especificação suplementar](https://github.com/APSCC/APSProject/wiki/Especifica%C3%A7%C3%A3o-suplementar)
 
 
 ## FASE DE ELABORAÇÃO
 ## Modelos de domínio
-[Lista de categorias](https://github.com/APSCC/APSProject/wiki/Lista-de-categorias)
-<br>[Regras de domínio](https://github.com/APSCC/APSProject/wiki/Regras-de-dom%C3%ADnio)
-<br>[Modelos de domínio](https://github.com/APSCC/APSProject/wiki/Modelo-de-dom%C3%ADnio)
+* [Lista de categorias](https://github.com/APSCC/APSProject/wiki/Lista-de-categorias)
+<br>* [Regras de domínio](https://github.com/APSCC/APSProject/wiki/Regras-de-dom%C3%ADnio)
+<br>* [Modelos de domínio](https://github.com/APSCC/APSProject/wiki/Modelo-de-dom%C3%ADnio)
 
 ## Diagramas de interação
 [Diagramas de sequência](https://github.com/APSCC/APSProject/wiki/Diagramas-de-sequ%C3%AAncia)
-<br>[Diagramas de comunicação](https://github.com/APSCC/APSProject/wiki/DIAGRAMAS-COMUNICACAO)
-<br>[Contratos de operação](https://github.com/APSCC/APSProject/wiki/Contratos-de-opera%C3%A7%C3%A3o)
+<br>* [Diagramas de comunicação](https://github.com/APSCC/APSProject/wiki/DIAGRAMAS-COMUNICACAO)
+<br>* [Contratos de operação](https://github.com/APSCC/APSProject/wiki/Contratos-de-opera%C3%A7%C3%A3o)
 
 
 
