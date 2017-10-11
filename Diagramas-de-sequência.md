@@ -1,1 +1,1 @@
-## Diagrama de sequência
+## Diagramas de sequência
