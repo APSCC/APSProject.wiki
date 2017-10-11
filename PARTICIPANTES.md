@@ -1,4 +1,4 @@
-## PARTICICPANTES
+## PARTICIPANTES
 
 Nome: Alfredo Henrique Sampaio Rodrigues <br>
 Idade: 19 anos <br>
