@@ -9,8 +9,7 @@ Operação: pedirMoto(origem, destino, motorista)
 <br>Criou-se uma instância de motorista[criação]
 <br>Associou-se o motorista com a corrida[Associação]
 ### Receber pedido
-<br>Operação: confirmaçãoPedido(destino: String, formaDePagmento:
-String);
+<br>Operação: confirmaçãoPedido(destino, formaDePagamento);
 <br>Referências cruzadas: CDU02 Receber Pedido
 <br>Pré-condições: existe um pedido em andamento
 <br>Pós-condições:
