@@ -2,7 +2,7 @@
 
 ## Análise e Projeto de Sistemas 
 
-[ENVOLVIDOS NO PROJETO](https://github.com/APSCC/APSProject/wiki/PARTICIPANTES)
+[Envolvidos do projeto](https://github.com/APSCC/APSProject/wiki/PARTICIPANTES)
 
 ## FASE DE CONCEPÇÃO
 
