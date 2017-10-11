@@ -1,3 +1,0 @@
-## GLOSARIO
-
-#### E-HAILING
