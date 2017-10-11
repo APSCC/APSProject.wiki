@@ -25,6 +25,7 @@
 ## FASE DE ELABORAÇÃO
 ## Modelos de domínio
 [Lista de categorias](https://github.com/APSCC/APSProject/wiki/Lista-de-categorias)
+<br>[Regras de domínio](https://github.com/APSCC/APSProject/wiki/Regras-de-dom%C3%ADnio)
 <br>[Modelos de domínio](https://github.com/APSCC/APSProject/wiki/Modelo-de-dom%C3%ADnio)
 
 ## Diagramas de interação
