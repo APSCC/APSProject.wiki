@@ -11,7 +11,12 @@
 
 <br>[Lista de riscos](https://github.com/APSCC/APSProject/wiki/LISTA-DE-RISCOS)
 <br>[Glossário](https://github.com/APSCC/APSProject/wiki/GLOSS%C3%81RIO)
-<br>[Casos de uso](https://github.com/APSCC/APSProject/wiki/CASOS-USOS)
+
+## CASOS DE USO
+<br> [Casos de uso completos](https://github.com/APSCC/APSProject/wiki/CASOS-DE-USO-COMPLETOS)
+<br>[Casos de uso resumidos](https://github.com/APSCC/APSProject/wiki/CASOS-DE-USO-RESUMIDOS)
+<br>[Casos de uso informais](https://github.com/APSCC/APSProject/wiki/CASOS-DE-USO-INFORMAIS)
+
 
 
 
