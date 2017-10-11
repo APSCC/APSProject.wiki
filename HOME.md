@@ -17,6 +17,11 @@
 <br>[Casos de uso resumidos](https://github.com/APSCC/APSProject/wiki/CASOS-DE-USO-RESUMIDOS)
 <br>[Casos de uso informais](https://github.com/APSCC/APSProject/wiki/CASOS-DE-USO-INFORMAIS)
 
+
+
+## FASE DE ELABORAÇÃO
+
+
 ## Diagramas de interação
 [Diagramas de sequência](https://github.com/APSCC/APSProject/wiki/Diagramas-de-sequ%C3%AAncia)
 <br>[Diagramas de comunicação](https://github.com/APSCC/APSProject/wiki/DIAGRAMAS-COMUNICACAO)
