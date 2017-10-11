@@ -30,8 +30,8 @@ O escopo do projeto pode não ter sido compreendido.
 <br> O sistema depende de outros sistemas, por exemplo autorização de pagamento, isso pode acarretar em possíveis falhas.
 
 
-[Glossário](https://github.com/APSCC/APSProject/wiki/GLOSS%C3%81RIO)
-[Casos de uso](https://github.com/APSCC/APSProject/wiki/CASOS-USOS)
+<br> [Glossário](https://github.com/APSCC/APSProject/wiki/GLOSS%C3%81RIO)
+<br> [Casos de uso](https://github.com/APSCC/APSProject/wiki/CASOS-USOS)
 
 
 
