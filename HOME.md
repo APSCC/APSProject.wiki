@@ -6,8 +6,7 @@
 
 
 
-<li><a [Participantes](https://github.com/APSCC/APSProject/wiki/PARTICIPANTES)></a>
-</li>
+<li> [Participantes](https://github.com/APSCC/APSProject/wiki/PARTICIPANTES) </li>
 [Casos de uso](https://github.com/APSCC/APSProject/wiki/CASOS-USOS)
 
 [Glossário](https://github.com/APSCC/APSProject/wiki/GLOSARIO)
