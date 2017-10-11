@@ -1,4 +1,4 @@
 ## CASOS DE USO COMPLETOS
-[CADASTRAR NOVO MOTOTAXISTA](https://github.com/APSCC/APSProject/wiki/CADASTRAR-MOTOTAXISTA)
+[Cadastrar mototaxista](https://github.com/APSCC/APSProject/wiki/CADASTRAR-MOTOTAXISTA)
 
-[REALIZAR PAGAMENTO](https://github.com/APSCC/APSProject/wiki/REALIZAR-PAGAMENTO)
+[Realizar pagamento](https://github.com/APSCC/APSProject/wiki/REALIZAR-PAGAMENTO)
