@@ -19,7 +19,7 @@
 
 ## Diagramas de interação
 [Diagramas de sequência](https://github.com/APSCC/APSProject/wiki/Diagramas-de-sequ%C3%AAncia)
-[Diagramas de comunicação](https://github.com/APSCC/APSProject/wiki/diagramasdecomunicacao)
+<br>[Diagramas de comunicação](https://github.com/APSCC/APSProject/wiki/diagramasdecomunicacao)
 
 
 
