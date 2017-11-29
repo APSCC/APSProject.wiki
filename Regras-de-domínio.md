@@ -1,5 +1,5 @@
 ## Regras de domínio:
- #### 1 – Todo mototaxista precisa conter informações da sua moto, e estar associado a uma única moto.<br>
+ #### 1 - Todo mototaxista precisa conter informações da sua moto, e estar associado a uma única moto.<br>
  #### 2 – O CPF precisa conter 11 dígitos.<br>
  #### 3 – O usuário precisa informar uma forma de pagamento ao realizar o pagamento.<br>
  #### 4 – Todo mototaxista precisa informar seus dados de CNH.<br>
