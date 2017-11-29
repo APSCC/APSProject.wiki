@@ -9,7 +9,6 @@ Nome: Francisco William de Sousa <br>
 Idade: 17 anos <br>
 Competências: Programação e Análise<br>
 Atribuições: Analista <br>
-Homoxessual
 
 Nome: José Magno Rodrigues de Paulo <br>
 Idade: 19 anos <br>
