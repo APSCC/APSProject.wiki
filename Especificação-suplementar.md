@@ -4,6 +4,8 @@
  * O sistema estará disponível para todos os tipos de usuários.<br>
  * O sistema deve ter tratamento de erros e registro de log dos
 mesmos.
+ * O sistema está apto a gerar relatórios caso o usuário socilite.>br>
+
 
 #### Usabilidade:
 * Interface do usuário deverá ser intuitiva e de fácil manuseamento.<br>
@@ -15,6 +17,7 @@ manuseamento da interface.
 horário que os motoristas também estarão disponíveis.<br>
 * O sistema será capaz de tratar erros com rapidez e fazer a
 comunicação correta com o motorista.
+* O sistema será capaz de identificar erros de entrada e pedir para o usuário corrigir.
 #### Manutenabilidade:
 * O sistema identificará facilmente todos os tipos de falhas.<br>
 * O sistema deverá ter facilidade para ser testado após ser feita
