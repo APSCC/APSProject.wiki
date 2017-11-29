@@ -7,7 +7,7 @@ Atribuições: Desenvolvedor <br>
 
 Nome: Francisco William de Sousa <br>
 Idade: 17 anos <br>
-Competências: Programação e Análise <br>
+Competências: Programação e Análise<br>
 Atribuições: Analista <br>
 
 Nome: José Magno Rodrigues de Paulo <br>
