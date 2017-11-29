@@ -18,7 +18,7 @@
 ## Outros requesitos
 * [Lista de riscos](https://github.com/APSCC/APSProject/wiki/LISTA-DE-RISCOS)
 * [Glossário](https://github.com/APSCC/APSProject/wiki/GLOSS%C3%81RIO)
-* [Telas referentes aos casos de uso principais](https://github.com/APSCC/APSProject/wiki/Telas-relacionadas-aos-CDU's-principais)
+* [Protótipos de interface](https://github.com/APSCC/APSProject/wiki/Telas-relacionadas-aos-CDU's-principais)
 * [Especificação suplementar](https://github.com/APSCC/APSProject/wiki/Especifica%C3%A7%C3%A3o-suplementar)
 
 
