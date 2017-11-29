@@ -1,4 +1,4 @@
-#### Caso de uso CDU2:  RECEBER PEDIDO
+#### Caso de uso CDU02:  RECEBER PEDIDO
 #### Escopo: Aplicação Motorista - MOTOAPP
 #### Nível: Objetivo do usuário
 #### Ator Principal: Motorista
