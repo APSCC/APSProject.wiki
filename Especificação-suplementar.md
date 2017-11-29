@@ -1,10 +1,12 @@
 
 #### Funcionalidade:
- * O acesso ao sistema somente será permitido com login e senha.<br>
- * O sistema estará disponível para todos os tipos de usuários.<br>
+ * Consultar históricos de pedidos anteriores.
+ * 
  * O sistema deve ter tratamento de erros e registro de log dos
 mesmos.
- * O sistema está apto a gerar relatórios caso o usuário solicite.<br>
+ * Gerar relatórios caso o usuário solicite.<br>
+ * Consulta de horários e datas de disponibilidade dos mototaxistas.
+
 
 
 #### Usabilidade:
