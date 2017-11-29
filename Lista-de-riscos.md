@@ -9,13 +9,15 @@ O valor projetado do sistema pode ser maior que o custo projetado.
 
 
 #### Riscos de recursos:
-Os profissionais envolvidos podem não se dar bem em trabalho em equipe.
 
+Os profissionais envolvidos podem não se dar bem em trabalho em equipe.
 <br> Podem faltar especialistas em algumas áreas específicas para o desenvolvimento do projeto, ocasionando em atrasos.
 <br> Um possível desmembramento da equipe pode ocasionar em problemas de projeto, ou até mesmo na manutenção do sistema quando estiver já em uso.
 <br> O tempo estipulado para conclusão pode ser ultrapassado.
 
+
 #### Riscos técnicos: 
+
 O escopo do projeto pode não ter sido compreendido.
 <br> A falta de conhecimento sobre mototaxistas por parte da equipe pode acabar gerando algum problema no sistema.
 <br> Os usuários do sistema podem sentir alguma dificuldade ao usar o mesmo, caso os desenvolvedores não se preocupem com a usabilidade,
