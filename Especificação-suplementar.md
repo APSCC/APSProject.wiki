@@ -4,7 +4,7 @@
  * O sistema estará disponível para todos os tipos de usuários.<br>
  * O sistema deve ter tratamento de erros e registro de log dos
 mesmos.
- * O sistema está apto a gerar relatórios caso o usuário socilite.>br>
+ * O sistema está apto a gerar relatórios caso o usuário solicite.<br>
 
 
 #### Usabilidade:
