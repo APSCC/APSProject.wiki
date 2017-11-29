@@ -5,7 +5,7 @@
 ## FASE DE CONCEPÇÃO
 
 ## Visão de negócio
-  A aplicação oferece um serviço e-hailing, oferecendo ao seus usuários uma maior facilidade e mobilidade na solicitação de um mototaxista, fazendo o pedido pelo próprio aplicativo,  como também facilitará a consulta de informações do mesmo, como número de celular, por exemplo. O aplicativo será uma aplicação mobile, disponível para android e IOS. A interface da aplicação contará com vários recursos, tendo como principais funcionalidades, o pedido de uma corrida, verificação de mototaxistas disponíveis e sua localização, a realização do pagamento pelo próprio aplicativo, além da avaliação da corrida e consulta de datas e horários de trabalho dos moto-taxis.
+  MotoApp é aplicação que oferece um serviço e-hailing, dispondo aos seus usuários uma maior facilidade e mobilidade na solicitação de um mototaxista, fazendo o pedido pelo próprio aplicativo, como também facilitará a consulta de informações do mesmo, como número de celular, por exemplo. O aplicativo será uma aplicação mobile, disponível para android e IOS. A interface da aplicação contará com vários recursos, tendo como principais funcionalidades, o pedido de uma corrida, verificação de mototaxistas disponíveis e sua localização, a realização do pagamento pelo próprio aplicativo, além da avaliação da corrida e consulta de datas e horários de trabalho dos mototaxistas.
 
 
 ## Casos de uso
