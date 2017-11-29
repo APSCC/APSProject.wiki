@@ -2,9 +2,6 @@
 
 ##  Análise e Projeto de Sistemas 
 
-
-[Envolvidos do projeto](https://github.com/APSCC/APSProject/wiki/PARTICIPANTES)
-
 ## FASE DE CONCEPÇÃO
 
 ## Visão de negócio
