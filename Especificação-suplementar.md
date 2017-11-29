@@ -1,7 +1,6 @@
 
 #### Funcionalidade:
  * Consultar históricos de pedidos anteriores.
- * 
  * O sistema deve ter tratamento de erros e registro de log dos
 mesmos.
  * Gerar relatórios caso o usuário solicite.<br>
