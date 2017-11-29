@@ -121,3 +121,70 @@ Interface de usuário com ícones visíveis e textos claros, para não gerar nen
 Frequência de Ocorrência: Quase contínuo. Problemas em aberto: 
 <br>Qual personalização é necessária para diferentes tipos de pagamentos?
 <br>O usuário pode informar que pagou enquanto o motorista estava Offline.
+
+
+## Caso de uso CDU4:  REALIZAR CADASTRO DE MOTOTAXISTA
+#### Escopo:  Aplicação para moto-táxi - (MotoApp)
+#### Nível:  Objetivo de Mototaxista 
+#### Ator Principal:  Mototaxista 
+
+#### Interessados e Interesses: 
+Mototaxista: Mototaxista deseja cadastrar-se no aplicativo para aproveitar as comunidades que o aplicativo oferece. Deseja que o aplicativo possa tirar todas possiveis dúvidas que possam aparecer durante o cadastramento. Há interesse que o cadastro no sistema seja simples e seguro. Pretende-se que ao fim do cadastramento e depois de o mototaxista concordar com os termos do aplicativo, o sistema possa enviar uma confirmação do cadastro no sistema.
+Aplicativo: Aplicativo deseja saber todos os possíveis dados do mototaxista para que ele possa usar o aplicativo. Precisa que o mototaxista seja coerente com as informações repassadas no momento da inscrição.
+Sindicato dos Taxistas de Crateús: O sindicato necessita saber qual motorista está usando aplicativo para fins de segurança do aplicativo e do motorista.
+
+
+#### Pré-condições: Mototaxista não está cadastrado 
+
+
+#### Garantia de sucesso principal: 
+Os dados repassados pelo mototaxista foram coerentes e a comissão que analisa os pedidos de cadastramentos aceitou o pedido de cadastro do mototaxista. O sistema enviará ao mototaxista a confirmação do seu pedido, poderá começar a usar o aplicativo.
+
+
+#### Cenário de sucesso principal :
+O mototaxista informa nome completo.<br>
+O mototaxista informa data de nascimento.<br>
+O mototaxista informa quantos anos ele é mototaxista.<br>
+O mototaxista informa CPF.<br>
+O mototaxista informa RG.<br>
+O mototaxista informa endereço completo.<br>
+O mototaxista informa CNH.<br>
+O mototaxista informa número da matrícula do sindicato.<br>
+O mototaxista informa o número do chassi do veículo.<br>
+O mototaxista informa marca, ano e modelo do veículo.<br>
+O mototaxista informa dados bancários para o sistema realizar pagamentos.<br>
+O mototaxista informa algum motivo que levou ele a querer usar o aplicativo.<br>
+O mototaxista concorda com os termos de uso do aplicativo.<br>
+A comissão aceitou o pedido de cadastramento.<br>
+O mototaxista receberá a confirmação de sucesso de cadastro.<br>
+Sistema envia boleto bancário ao mototaxista pagar, para adesão ao aplicativo .<br>
+Após pagamento da taxa o aplicativo é liberado para que o mototaxista usar.<br>
+
+
+#### Extensões(Fluxo Alternativo):
+O mototaxista se atrapalha e coloca dados errados.<br>
+O sistema ficará sempre questionando se tem o mototaxista tem certeza se quer continuar.<br>
+O mototaxista esqueceu de preencher alguma pergunta .<br>
+O sistema irá acusar dizendo que um pergunta não foi preenchida.<br>
+O mototaxista não concordou com os termos do aplicação.<br>
+O sistema irá acusar dizendo que  que o mototaxista precisa concordar com os termos da aplicação ou então ele não pode usar o aplicativo.<br>
+O mototaxista concordou com e enviou os dados para análise.<br>
+Os analistas do aplicativo não aceitaram a inscrição do mototaxista pode acharam que têm inconsistência de dados.<br>
+O mototaxista terá um prazo de duas(2) semanas para recorrer, mostrando para os analistas os papéis que comprovam a veracidade dos fatos.<br>
+Os analistas do aplicativo não aceitaram a inscrição do mototaxista mesmo após a recorrência.<br>
+O mototaxista não terá acesso às funções do aplicativo.<br>
+Os analistas do aplicativo aceitaram a inscrição do mototaxista mesmo após a recorrência.<br>
+O mototaxista receberá a confirmação de sucesso de cadastro.<br>
+Sistema envia boleto bancário ao mototaxista pagar, para adesão ao aplicativo .<br>
+O mototaxista não pagou o boleto bancário.<br>
+O mototaxista terá um prazo de duas(2) semanas para pedir um novo boleto.<br>
+O mototaxista não pagou novamente o boleto bancário.<br>
+Sistema joga fora os dados daquela inscrição.<br>
+O mototaxista terá que fazer uma nova inscrição.<br>
+O mototaxista pagou o boleto bancário.<br>
+Após pagamento da taxa o aplicativo é liberado para que o mototaxista usar.<br>
+
+
+#### Requisitos Especiais: 
+-Interface do aplicativo com ícones bem visíveis e textos claros e objetivos não gerando nenhum tipo de ambiguação.<br>
+-Resposta da confirmação de inscrição seja rápida.<br>
