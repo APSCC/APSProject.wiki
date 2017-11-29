@@ -22,4 +22,8 @@
 <a href="https://imgur.com/HYEIFw8"><img src="https://i.imgur.com/HYEIFw8.png" title="source: imgur.com" /></a>
 
 
-* [Tela CDU04](https://github.com/APSCC/APSProject/wiki/Tela-cadastrar-mototaxista-CDU04.)
+### CASO DE USO CDU04
+
+<a href="https://imgur.com/zEzlp83"><img src="https://i.imgur.com/zEzlp83.png" title="source: imgur.com" /></a>
+
+<a href="https://imgur.com/ymAkuy7"><img src="https://i.imgur.com/ymAkuy7.png" title="source: imgur.com" /></a>
