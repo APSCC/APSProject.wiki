@@ -23,13 +23,11 @@ comunicação correta com o motorista.
 * O sistema deverá ter facilidade para ser testado após ser feita
 alterações
 
-#### Restrições de Implementação:
-* O sistema será desenvolvido em linguagem Java utilizando a
-plataforma Android Studio.<br>
-* Banco de dados MySQL.
-
 #### Componentes comprados:
 * API de mapas e sistema de autorização de pagamento.
 
 #### Componentes livres:
 * Hospedar em servidor Apache Tomcat
+
+#### Plataformas de interesse
+* Dispositivos móveis
