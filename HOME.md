@@ -1,6 +1,6 @@
 ## UFC - Campus de Crateús
 
-##  Análise e Projeto de Sistemas 
+## Análise e Projeto de Sistemas 
 
 ## FASE DE CONCEPÇÃO
 
