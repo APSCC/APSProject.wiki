@@ -38,4 +38,4 @@
 * [Diagrama de classes](https://github.com/APSCC/APSProject/wiki/Diagrama-de-classes)
 * [Diagrama de pacotes](https://github.com/APSCC/APSProject/wiki/Diagrama-de-pacotes)
 * [Diagrama de atividades]
-* [Diagramas de máquina de estados]
+* [Diagramas de máquina de estados](https://github.com/APSCC/APSProject/wiki/Diagrama-de-m%C3%A1quina-de-estados)
