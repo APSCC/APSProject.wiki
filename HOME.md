@@ -34,3 +34,5 @@
 
 
 ## Iteração 2
+
+* [Diagrama de classes](https://github.com/APSCC/APSProject/wiki/Diagrama-de-classes)
