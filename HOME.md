@@ -36,3 +36,6 @@
 ## Iteração 2
 
 * [Diagrama de classes](https://github.com/APSCC/APSProject/wiki/Diagrama-de-classes)
+* [Diagrama de pacotes](https://github.com/APSCC/APSProject/wiki/Diagrama-de-pacotes)
+* [Diagrama de atividades]
+* [Diagramas de máquina de estados]
