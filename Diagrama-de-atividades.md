@@ -5,5 +5,5 @@
 ### Realizar Pagamento
 <a href="https://imgur.com/Lql3jQj"><img src="https://i.imgur.com/Lql3jQj.png" title="source: imgur.com" /></a>
 
-###  - Cadstrar Motorista
+###  - Cadastrar Motorista
 <a href="https://imgur.com/n52hkcJ"><img src="https://i.imgur.com/n52hkcJ.png" title="source: imgur.com" /></a>
